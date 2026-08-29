@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ইন্ডিয়ান ভিসা — ক্যাটাগরি ও প্রয়োজনীয় কাগজপত্র</title>
+<style>
+  :root{
+    --bg:#0a0c12;
+    --panel:#12141d;
+    --panel2:#171a26;
+    --border:#262b3a;
+    --text:#f2f3f7;
+    --muted:#9aa1b2;
+    --accent:#6d5bff;
+    --accent2:#22d3ee;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Segoe UI',system-ui,-apple-system,sans-serif;
+    background:
+      radial-gradient(circle at 10% -10%, rgba(109,91,255,.18), transparent 40%),
+      radial-gradient(circle at 100% 0%, rgba(34,211,238,.12), transparent 40%),
+      var(--bg);
+    color:var(--text);
+    padding:34px 16px 70px;
+  }
+  .wrap{ max-width:880px; margin:0 auto; }
+
+  header{ text-align:center; margin-bottom:30px; }
+  header .logo{
+    font-size:11px; letter-spacing:2px; color:var(--muted);
+    text-transform:uppercase; margin-bottom:8px;
+  }
+  header h1{
+    font-size:22px; margin:0 0 8px; font-weight:800;
+    background:linear-gradient(90deg,#8f7bff,#22d3ee);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  header p{ margin:0; font-size:12.5px; color:var(--muted); line-height:1.6; }
+
+  .section{
+    background:linear-gradient(165deg,var(--panel),var(--panel2));
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:22px 22px 24px;
+    margin-top:22px;
+  }
+  .section h2{
+    font-size:16px; margin:0 0 14px;
+    display:flex; align-items:center; gap:8px;
+  }
+  .section h2 .dot{
+    width:8px; height:8px; border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    flex-shrink:0;
+  }
+
+  .doc-list{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+  .doc-list li{
+    display:flex; gap:10px; align-items:flex-start;
+    font-size:13px; line-height:1.6; color:var(--text);
+    background:#0a0c12; border:1px solid var(--border);
+    padding:10px 12px; border-radius:10px;
+  }
+  .doc-list li .n{
+    flex-shrink:0; width:20px; height:20px; border-radius:6px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff; font-size:11px; font-weight:700;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .doc-list li b{ color:#fff; }
+  .doc-list li .sub{ color:var(--muted); font-size:11.5px; display:block; margin-top:2px; }
+
+  .cat-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:12px;
+  }
+  .cat-card{
+    background:#0a0c12; border:1px solid var(--border);
+    border-radius:12px; padding:14px;
+  }
+  .cat-card .tag{
+    display:inline-block; font-size:10px; font-weight:700;
+    padding:2px 8px; border-radius:20px; margin-bottom:8px;
+    background:rgba(109,91,255,.18); color:#b3a8ff;
+    border:1px solid rgba(109,91,255,.35);
+  }
+  .cat-card h3{ font-size:13.5px; margin:0 0 6px; }
+  .cat-card p{ font-size:11.5px; color:var(--muted); margin:0; line-height:1.55; }
+
+  .visa-tag{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:11px; font-weight:700; letter-spacing:.5px;
+    padding:4px 10px; border-radius:20px; margin-bottom:12px;
+  }
+  .checklist{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+  .checklist li{
+    display:flex; gap:10px; align-items:flex-start;
+    font-size:12.5px; line-height:1.6; color:var(--text);
+    background:#0a0c12; border:1px solid var(--border);
+    padding:9px 12px; border-radius:9px;
+  }
+  .checklist li .chk{
+    flex-shrink:0; width:18px; height:18px; border-radius:5px;
+    background:rgba(52,211,153,.15); border:1px solid rgba(52,211,153,.4);
+    color:#34d399; font-size:11px; font-weight:700;
+    display:flex; align-items:center; justify-content:center; margin-top:1px;
+  }
+  .checklist li .sub{ color:var(--muted); font-size:11px; display:block; margin-top:2px; }
+  .checklist .or-tag{
+    font-size:9.5px; color:var(--muted); text-align:center; margin:-2px 0;
+    text-transform:uppercase; letter-spacing:1px;
+  }
+
+  .note{
+    font-size:12px; color:var(--muted); line-height:1.7;
+    background:rgba(245,158,11,.08); border:1px solid rgba(245,158,11,.3);
+    padding:12px 14px; border-radius:10px; margin-top:6px;
+  }
+  .note b{ color:#f5b342; }
+
+  footer{
+    max-width:820px; margin:32px auto 0; text-align:center;
+    font-size:11px; color:var(--muted); line-height:1.7;
+    border-top:1px solid var(--border); padding-top:16px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">SAFEZEN — INTERNATIONAL AGENCY</div>
+    <h1>ইন্ডিয়ান ভিসা: ক্যাটাগরি ও প্রয়োজনীয় কাগজপত্র</h1>
+    <p>IVAC-এর অফিসিয়াল তথ্যের ভিত্তিতে সহজ বাংলায় সংক্ষিপ্ত গাইড — যাতে যে কেউ সহজেই বুঝতে পারে কোন ভিসায় কী কী লাগবে।</p>
+  </header>
+
+  <!-- General Documents -->
+  <div class="section">
+    <h2><span class="dot"></span>সব ধরনের ভিসার জন্য সাধারণ ডকুমেন্ট (বাধ্যতামূলক)</h2>
+    <ul class="doc-list">
+      <li><span class="n">1</span><div><b>পাসপোর্ট</b> — মূল কপি, আবেদনের সময় থেকে কমপক্ষে ৬ মাস মেয়াদ থাকতে হবে, কমপক্ষে ২টা ফাঁকা পাতা লাগবে। পাসপোর্টের ২ ও ৩ নম্বর পাতার ফটোকপি জমা দিতে হবে। <span class="sub">সব পুরনো পাসপোর্টও (যদি থাকে) জমা দিতে হবে — না দিলে আবেদন অসম্পূর্ণ ধরা হবে।</span></div></li>
+      <li><span class="n">2</span><div><b>ছবি</b> — সাম্প্রতিক (৩ মাসের কম পুরনো), 2x2 ইঞ্চি (350x350 পিক্সেল), সাদা ব্যাকগ্রাউন্ডে পূর্ণ মুখমণ্ডল দেখা যায় এমন রঙিন ছবি।</div></li>
+      <li><span class="n">3</span><div><b>ঠিকানার প্রমাণ (বর্তমান)</b> — জাতীয় পরিচয়পত্রের কপি + ইউটিলিটি বিল (বিদ্যুৎ/টেলিফোন/গ্যাস/পানি), ৬ মাসের বেশি পুরনো না হতে হবে।</div></li>
+      <li><span class="n">4</span><div><b>পেশার প্রমাণ</b> — চাকরিজীবীদের জন্য এমপ্লয়ার সার্টিফিকেট, শিক্ষার্থীদের জন্য শিক্ষা প্রতিষ্ঠানের আইডি কার্ড, অবসরপ্রাপ্তদের জন্য অবসরের কাগজপত্র।</div></li>
+      <li><span class="n">5</span><div><b>আর্থিক সচ্ছলতার প্রমাণ</b> — SBI ট্রাভেল কার্ড / সাম্প্রতিক ৩ মাসের ব্যাংক স্টেটমেন্ট / ন্যূনতম $150 (প্রতি আবেদনকারী) সমমূল্যের ডলার এনডোর্সমেন্ট (১ মাসের বেশি পুরনো না) / ইন্টারন্যাশনাল ক্রেডিট কার্ড। <span class="sub">ভুয়া ডলার এনডোর্সমেন্ট প্রমাণিত হলে ভিসা সরাসরি বাতিল হয়ে যায়।</span></div></li>
+      <li><span class="n">6</span><div><b>অনলাইন ভিসা অ্যাপ্লিকেশন ফর্ম</b> — যেটাতে BGD রেজিস্ট্রেশন নম্বর থাকবে, এবং সেই ফর্মেই ছবি স্ক্যান করে আপলোড করতে হবে।</div></li>
+      <li><span class="n">7</span><div><b>তথ্যের মিল</b> — বর্তমান পাসপোর্ট, পুরনো পাসপোর্ট, NID এবং জন্ম সনদে জন্মতারিখ ও জন্মস্থান একই হতে হবে।</div></li>
+    </ul>
+  </div>
+
+  <!-- Tourist Visa Checklist -->
+  <div class="section">
+    <h2><span class="dot"></span>ট্যুরিস্ট ভিসা — নির্দিষ্ট চেকলিস্ট</h2>
+    <span class="visa-tag" style="background:rgba(52,211,153,.15);color:#34d399;border:1px solid rgba(52,211,153,.35);">উপরের ৭টি সাধারণ ডকুমেন্টের পাশাপাশি এগুলোও লাগবে না — ট্যুরিস্ট ভিসার নিজস্ব তালিকা এখানে সম্পূর্ণ দেওয়া হলো:</span>
+    <ul class="checklist">
+      <li><span class="chk">✓</span><div><b>পাসপোর্ট (মূল)</b> — কমপক্ষে ৬ মাস মেয়াদ, ২টা ফাঁকা পাতা <span class="sub">+ সব পুরনো পাসপোর্ট</span></div></li>
+      <li><span class="chk">✓</span><div><b>রঙিন ছবি</b> — 2x2, সাদা ব্যাকগ্রাউন্ড, সাম্প্রতিক</div></li>
+      <li><span class="chk">✓</span><div><b>NID অথবা জন্ম সনদের কপি</b></div></li>
+      <li><span class="chk">✓</span><div><b>ঠিকানার প্রমাণ</b> — বিদ্যুৎ/গ্যাস/ল্যান্ডফোন বিল (৬ মাসের কম পুরনো)</div></li>
+      <li><span class="chk">✓</span><div><b>আর্থিক সচ্ছলতা</b> — শেষ ৬ মাসের ব্যাংক স্টেটমেন্ট + $150 ডলার এনডোর্সমেন্ট (৩ মাসের কম পুরনো) অথবা ইন্টারন্যাশনাল ক্রেডিট/ট্রাভেল কার্ড</div></li>
+      <li><span class="chk">✓</span><div><b>পেশার প্রমাণ</b> <span class="sub">সরকারি চাকরি → GO কপি | বেসরকারি → এমপ্লয়ার সার্টিফিকেট | ব্যবসায়ী → ট্রেড লাইসেন্স/রেজিস্ট্রেশন | শিক্ষার্থী → ইনস্টিটিউট আইডি | অবসরপ্রাপ্ত → পেনশন/অবসরের কাগজ</span></div></li>
+    </ul>
+  </div>
+
+  <!-- Double Entry / Embassy Face Visa Checklist -->
+  <div class="section">
+    <h2><span class="dot"></span>ডাবল এন্ট্রি ভিসা (এম্বাসি ফেস) — নির্দিষ্ট চেকলিস্ট</h2>
+    <span class="visa-tag" style="background:rgba(168,85,247,.15);color:#c9a4ff;border:1px solid rgba(168,85,247,.35);">যাদের গন্তব্য তৃতীয় কোনো দেশ, যার দূতাবাস বাংলাদেশে নেই কিন্তু ভারতে আছে — তাদের জন্য এই ভিসা।</span>
+    <ul class="checklist">
+      <li><span class="chk">✓</span><div>উপরের <b>৭টি সাধারণ ডকুমেন্ট</b> (পাসপোর্ট, ছবি, NID, ঠিকানা, আর্থিক সচ্ছলতা, পেশার প্রমাণ, অনলাইন ফর্ম)</div></li>
+      <li><span class="chk">✓</span><div><b>তৃতীয় দেশের ভিসা</b> — যে দেশের এম্বাসিতে ভারতে গিয়ে আবেদন করবেন, সেই দেশের বৈধ ভিসা (অথবা আবেদনের প্রমাণ)</div></li>
+      <li><span class="chk">✓</span><div><b>কনফার্ম রিটার্ন টিকেট</b> — উভয় দিকের যাত্রার টিকেট</div></li>
+      <li><span class="chk">✓</span><div><b>হোটেল বুকিং</b> — ভারতে অবস্থানকালীন হোটেল বুকিং কনফার্মেশন</div></li>
+    </ul>
+    <div class="note" style="margin-top:12px;">
+      <b>নোট:</b> সাধারণত প্রতি এন্ট্রিতে ৭২ ঘণ্টা (৩ দিন) পর্যন্ত থাকার অনুমতি থাকে, ভিসার মেয়াদ সাধারণত ৩ মাস — তবে এন্ট্রি সংখ্যা ও অবস্থানকাল সম্পূর্ণভাবে ভারতীয় দূতাবাসের বিবেচনাধীন।
+    </div>
+  </div>
+
+  <!-- Medical Visa Checklist -->
+  <div class="section">
+    <h2><span class="dot"></span>মেডিকেল ভিসা — নির্দিষ্ট চেকলিস্ট</h2>
+    <span class="visa-tag" style="background:rgba(245,158,11,.15);color:#f5b342;border:1px solid rgba(245,158,11,.35);">উপরের ৭টি সাধারণ ডকুমেন্টের পাশাপাশি এগুলোও লাগবে:</span>
+    <ul class="checklist">
+      <li><span class="chk">✓</span><div><b>পাসপোর্ট (মূল)</b> — কমপক্ষে ৬ মাস মেয়াদ, ২টা ফাঁকা পাতা <span class="sub">+ সব পুরনো পাসপোর্ট</span></div></li>
+      <li><span class="chk">✓</span><div><b>রঙিন ছবি</b> — 2x2, সাদা ব্যাকগ্রাউন্ড</div></li>
+      <li><span class="chk">✓</span><div><b>NID অথবা জন্ম সনদের কপি</b></div></li>
+      <li><span class="chk">✓</span><div><b>ঠিকানার প্রমাণ</b> — বিদ্যুৎ/গ্যাস/ল্যান্ডফোন বিল</div></li>
+      <li><span class="chk">✓</span><div><b>আর্থিক সচ্ছলতা</b> — ব্যাংক স্টেটমেন্ট / ডলার এনডোর্সমেন্ট / ট্রাভেল কার্ড</div></li>
+      <li><span class="chk">✓</span><div><b>পেশার প্রমাণ</b></div></li>
+      <li><span class="chk">✓</span><div><b>মেডিকেল ডকুমেন্ট</b> — বাংলাদেশের ডাক্তারের রেফারেন্স/রিপোর্ট সহ রোগের বিবরণ</div></li>
+      <li><span class="chk">✓</span><div><b>ভারতীয় হাসপাতালের অ্যাপয়েন্টমেন্ট লেটার</b> — রোগী ও attendant-এর পাসপোর্ট বিবরণ, অ্যাপয়েন্টমেন্টের তারিখ, ডাক্তারের নাম উল্লেখসহ</div></li>
+      <li><span class="chk">✓</span><div><b>নাবালক রোগী</b> হলে অভিভাবককে বাধ্যতামূলক medical attendant (MX ভিসা) হিসেবে সাথে যেতে হবে</div></li>
+      <li><span class="chk">✓</span><div><b>অঙ্গ প্রতিস্থাপন (কিডনি/লিভার ইত্যাদি)</b> হলে আইন মন্ত্রণালয় ও পররাষ্ট্র মন্ত্রণালয়ের অনুমতি লাগবে</div></li>
+    </ul>
+  </div>
+
+  <div class="note">
+    <b>⚠ গুরুত্বপূর্ণ:</b> উপরের তালিকায় শুধু <b>সাধারণ ডকুমেন্ট</b> দেওয়া আছে যা সব আবেদনের জন্য বাধ্যতামূলক। প্রতিটা নির্দিষ্ট সাব-ক্যাটাগরির (যেমন Employment Visa, Student Visa ইত্যাদি) জন্য এর বাইরেও অতিরিক্ত ডকুমেন্ট (যেমন অফার লেটার, ভর্তির প্রমাণ, FRRO রেজিস্ট্রেশন ইত্যাদি) লাগতে পারে। ক্লায়েন্টের নির্দিষ্ট ভিসা ক্যাটাগরি অনুযায়ী চূড়ান্ত ডকুমেন্ট তালিকা IVAC-এর অফিসিয়াল সাইট থেকে যাচাই করে নেওয়া উচিত।
+  </div>
+
+  <!-- Visa Categories (moved to end) -->
+  <div class="section">
+    <h2><span class="dot"></span>ভিসার প্রধান ক্যাটাগরি (মোট ১১টি প্রধান ক্যাটাগরি, ৪৯টি সাব-ক্যাটাগরি)</h2>
+    <div class="cat-grid">
+
+      <div class="cat-card"><span class="tag">B</span><h3>বিজনেস ভিসা</h3><p>ব্যবসায়িক কাজে ভ্রমণ, খেলোয়াড়/কোচ, কালচারাল পারফরম্যান্স, কনফারেন্স, ফিল্ম শুটিং ইত্যাদির জন্য (৭টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">D</span><h3>ডিপ্লোম্যাটিক ভিসা</h3><p>কূটনৈতিক পাসপোর্টধারী ও UN কূটনীতিকদের জন্য (১০টি সাব-ক্যাটাগরি, ডিপেন্ডেন্টসহ)।</p></div>
+
+      <div class="cat-card"><span class="tag">E</span><h3>ওয়ার্ক ভিসা</h3><p>ভারতে চাকরির জন্য, NGO-তে কর্মরত, বা মিশনারি/ধর্মীয় কাজের জন্য (৩টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">F</span><h3>ফ্যামিলি ভিসা</h3><p>বিজনেস/ওয়ার্ক/জার্নালিস্ট/স্টুডেন্ট/মেডিকেল ভিসাধারীর উপর নির্ভরশীল পরিবারের সদস্যদের জন্য।</p></div>
+
+      <div class="cat-card"><span class="tag">J</span><h3>জার্নালিস্ট ভিসা</h3><p>ভারতে স্বীকৃত সাংবাদিক অথবা বিজ্ঞাপন/ডকুমেন্টারি শুটিংয়ের জন্য (২টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">M</span><h3>মেডিকেল ভিসা</h3><p>চিকিৎসার জন্য (আয়ুশ পদ্ধতিসহ), রোগীর সাথে থাকা attendant-দের জন্যও (৪টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">O</span><h3>অফিসিয়াল ভিসা</h3><p>নন-ডিপ্লোম্যাটিক সরকারি কর্মকর্তা ও UN কর্মকর্তাদের জন্য (৮টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">S</span><h3>স্টুডেন্ট ভিসা</h3><p>উচ্চশিক্ষা, স্কুল শিক্ষা, যোগ/বৈদিক/সংগীত-নৃত্য চর্চা, গবেষণা, ইন্টার্নশিপের জন্য (৫টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">T</span><h3>ট্যুরিস্ট ভিসা</h3><p>ভ্রমণ, আত্মীয়-বন্ধু দেখা, স্বল্পমেয়াদী যোগ/চিকিৎসা/কোর্স, এবং মাউন্টেনিয়ারিং অভিযানের জন্য (২টি সাব-ক্যাটাগরি)।</p></div>
+
+      <div class="cat-card"><span class="tag">TR</span><h3>ট্রানজিট ভিসা</h3><p>ভারত হয়ে অন্য দেশে যাওয়ার সময় শুধু ট্রানজিটের জন্য।</p></div>
+
+      <div class="cat-card"><span class="tag">X</span><h3>মিসলেনিয়াস ভিসা</h3><p>PIO/OCI সংক্রান্ত, আশ্রম/মিশনারি সংস্থায় যোগদান, ডাবল-এন্ট্রি (শুধু বাংলাদেশিদের জন্য), এবং অন্য কোনো ক্যাটাগরিতে না পড়া ক্ষেত্রে (৫টি সাব-ক্যাটাগরি)।</p></div>
+
+    </div>
+  </div>
+
+  <footer>
+    তথ্যসূত্র: ivacbd.com (Kind of Visas &amp; Documents) এবং High Commission of India, Dhaka-এর অফিসিয়াল "Visa Documents: Category-wise" নথি। এই সারাংশ শুধু দ্রুত বোঝার জন্য, চূড়ান্ত সিদ্ধান্তের আগে সবসময় অফিসিয়াল সাইট বা IVAC অফিসে যাচাই করে নিন।
+  </footer>
+
+</div>
+</body>
+</html>
